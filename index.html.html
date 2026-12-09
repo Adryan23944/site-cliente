@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chevolks Auto Center</title>
+<meta name="claude:search" content="Site animado da oficina mecânica Chevolks Auto Center, em Mandaguari-PR, com um fusquinha vermelho de desenho animado como mascote. Tem serviços, tabela de referência de manutenção, diferenciais, contato e botão de WhatsApp. Visual retrô em vermelho, preto e creme.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;700;800&display=swap">
+<style>
+:root{--bg:#fbf4e6;--surface:#fff;--text:#1d1a17;--muted:#6a625a;--red:#e0211d;--red2:#ff5a45;--dark:#16110f;--line:#e6dac3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110f;--surface:#221b18;--text:#f5ece0;--muted:#b8aa99;--dark:#0b0807;--line:#3a2f29;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15110f;--surface:#221b18;--text:#f5ece0;--muted:#b8aa99;--dark:#0b0807;--line:#3a2f29;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Nunito',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.03em;line-height:1;margin:0}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(15,10,8,.92);backdrop-filter:blur(8px);color:#f5ece0;border-bottom:4px solid var(--red)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Bebas Neue',Impact,sans-serif;font-size:1.6rem;letter-spacing:.04em}
+.brand img{height:40px;border-radius:6px;transition:transform .3s}
+.brand:hover img{transform:rotate(-8deg) scale(1.1)}
+.brand span{color:var(--red2)}
+nav{display:flex;gap:6px;font-weight:800;font-size:.95rem}
+nav a{text-decoration:none;padding:8px 12px;border-radius:8px;transition:.2s}
+nav a:hover{background:var(--red)}
+@media(max-width:680px){nav{display:none}}
+.hero{position:relative;overflow:hidden;color:#f5ece0;background:radial-gradient(circle at 75% 40%,#7a1210 0,#2a0f0d 40%,var(--dark) 75%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr;text-align:center;gap:30px;align-items:center;padding-top:80px;padding-bottom:130px}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;text-align:center;padding-top:40px}.cta{justify-content:center}.mascot{order:-1}}
+.gear{position:absolute;opacity:.09;font-size:12rem;line-height:1;animation:spin 24s linear infinite;user-select:none}
+.g1{top:-30px;left:-40px}.g2{bottom:20px;right:-50px;animation-direction:reverse;font-size:9rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:.8rem;padding:5px 14px;border-radius:99px;letter-spacing:.07em;text-transform:uppercase;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(224,33,29,.7)}70%,100%{box-shadow:0 0 0 14px rgba(224,33,29,0)}}
+.hero h1{font-size:clamp(3.4rem,11vw,6.6rem);margin:16px 0 12px;text-shadow:4px 4px 0 rgba(0,0,0,.4)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--red2),#ffb199,var(--red2));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.hero p{font-size:1.15rem;max-width:30em;color:#e2d6c5;margin:0 auto 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:800;padding:14px 26px;border-radius:12px;text-decoration:none;border:2px solid var(--red);box-shadow:0 5px 0 #8c100d;transition:.15s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 0 #8c100d}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #8c100d}
+.btn.o{background:transparent;border-color:#f5ece0;box-shadow:0 5px 0 rgba(245,236,224,.3)}
+.mascot{display:flex;justify-content:center;animation:drive 1.1s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes drive{from{transform:translateX(120%) rotate(8deg);opacity:0}}
+.mascot img{width:100%;max-width:340px;border-radius:22px;border:5px solid var(--red);box-shadow:12px 12px 0 rgba(224,33,29,.4),0 0 60px rgba(224,33,29,.35);animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.road{position:absolute;left:0;right:0;bottom:0;height:56px;background:#241c19;border-top:6px solid #3b2f2a;z-index:1}
+.road::before{content:"";position:absolute;left:0;right:0;top:24px;height:7px;background:repeating-linear-gradient(90deg,#f5c542 0 50px,transparent 50px 100px);animation:road 1.2s linear infinite}
+@keyframes road{to{background-position:100px 0}}
+.fusca{position:absolute;bottom:6px;left:0;width:140px;z-index:2;animation:cruise 13s linear infinite}@keyframes cruise{from{transform:translateX(-170px)}to{transform:translateX(100vw)}}.lf .wh{transform-box:fill-box;transform-origin:center;animation:spin .45s linear infinite}.fusca .bn{animation:rumble .35s ease-in-out infinite alternate}@keyframes rumble{to{transform:translateY(-1.5px)}}.strip{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;border-block:4px solid var(--dark);transform:rotate(-1.2deg);margin:-14px -10px 0;position:relative;z-index:3}
+.strip div{display:inline-block;padding:12px 0;font-family:'Bebas Neue',Impact,sans-serif;font-size:1.7rem;letter-spacing:.08em;animation:marq 24s linear infinite}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:70px 0}
+.title{text-align:center;margin-bottom:38px}
+.title h2{font-size:clamp(2.4rem,7vw,3.6rem)}
+.title h2::after{content:"";display:block;width:80px;height:6px;background:var(--red);margin:12px auto 0;border-radius:3px}
+.title p{color:var(--muted);margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{position:relative;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:26px;overflow:hidden;transition:.25s}
+.card::before{content:"";position:absolute;left:0;top:0;height:5px;width:0;background:var(--red);transition:width .35s}
+.card:hover{transform:translateY(-8px) rotate(-.6deg);border-color:var(--red);box-shadow:0 18px 30px -12px rgba(224,33,29,.45)}
+.card:hover::before{width:100%}
+.ic{font-size:2.4rem;display:inline-block}
+.card:hover .ic{animation:wig .6s}
+@keyframes wig{25%{transform:rotate(-18deg) scale(1.2)}75%{transform:rotate(18deg) scale(1.2)}}
+.card h3{font-size:1.8rem;margin:10px 0 6px}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.alt{background:var(--surface);border-block:2px solid var(--line)}
+.tbl{overflow-x:auto;border:2px solid var(--line);border-radius:16px;background:var(--bg)}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line)}
+th{background:var(--dark);color:#f5ece0;font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:.06em;font-weight:400;font-size:1.2rem}
+tbody tr{transition:.2s}tbody tr:hover{background:var(--red);color:#fff}
+tr:last-child td{border-bottom:0}td:first-child{font-weight:800}
+.note{font-size:.85rem;color:var(--muted);text-align:center;margin-top:12px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.why div{text-align:center;padding:26px 16px;border-radius:16px;background:var(--dark);color:#e2d6c5;transition:.25s}
+.why div:hover{transform:scale(1.05);background:var(--red);color:#fff}
+.why b{display:block;font-family:'Bebas Neue',Impact,sans-serif;font-size:2.8rem;color:var(--red2);line-height:1;margin-bottom:6px;transition:.25s}
+.why div:hover b{color:#fff}
+.why i{display:block;font-style:normal;font-size:2.4rem;margin-bottom:6px;transition:.3s}.why div:hover i{transform:scale(1.25) rotate(-8deg)}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px 14px;counter-reset:s}.steps div{position:relative;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:30px 14px 18px;text-align:center;font-weight:800;counter-increment:s;transition:.25s}.steps div:hover{border-color:var(--red);transform:translateY(-6px)}.steps div::before{content:counter(s);position:absolute;top:-17px;left:50%;transform:translateX(-50%);width:36px;height:36px;line-height:36px;border-radius:50%;background:var(--red);color:#fff;font-family:'Bebas Neue',Impact,sans-serif;font-size:1.4rem}.steps small{display:block;font-weight:400;color:var(--muted);margin-top:4px}.contact{background:linear-gradient(135deg,var(--red),#a3120f);color:#fff}
+.contact .title p{color:#ffe3e1}.contact .title h2::after{background:#fff}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.cgrid div{background:rgba(0,0,0,.22);border-radius:14px;padding:20px;transition:.25s}
+.cgrid div:hover{background:rgba(0,0,0,.4);transform:translateY(-4px)}
+.cgrid h3{font-size:1.5rem;margin-bottom:6px}.cgrid p{margin:0}
+.cgrid a{font-weight:800}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:#25d366;color:#fff;font-weight:800;text-decoration:none;padding:14px 20px;border-radius:99px;box-shadow:0 6px 18px rgba(0,0,0,.35);animation:wapulse 2s infinite}
+@keyframes wapulse{0%{box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 0 rgba(37,211,102,.7)}70%,100%{box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 18px rgba(37,211,102,0)}}
+footer{background:var(--dark);color:#b8aa99;text-align:center;padding:26px 20px 80px;font-size:.9rem}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.lf{height:40px;width:auto;overflow:visible;flex:none}
+.lf .car{animation:fbounce .5s ease-in-out infinite alternate}
+.lf .wh{transform-box:fill-box;transform-origin:center;animation:fspin .7s linear infinite}
+.lf .puff{transform-box:fill-box;transform-origin:center;opacity:0;animation:fpuff 1.4s ease-out infinite}
+.lf .puff.p2{animation-delay:.7s}
+.lf .spd{animation:fspd .6s linear infinite}
+.brand:hover .lf{animation:fhop .5s ease}
+@keyframes fbounce{to{transform:translateY(-1.2px) rotate(-.6deg)}}
+@keyframes fspin{to{transform:rotate(360deg)}}
+@keyframes fpuff{0%{opacity:.7;transform:translate(0,0) scale(.4)}100%{opacity:0;transform:translate(-9px,-4px) scale(1.3)}}
+@keyframes fspd{0%{opacity:0;transform:translateX(6px)}50%{opacity:.8}100%{opacity:0;transform:translateX(-6px)}}
+@keyframes fhop{40%{transform:translateY(-6px) rotate(-6deg)}}
+.fusca{bottom:20px}
+header{overflow:visible}
+header .wrap{position:relative;z-index:1}
+.hroad{position:absolute;left:0;right:0;bottom:0;height:24px;overflow:hidden;pointer-events:none;z-index:0}
+.hcar{position:absolute;left:0;bottom:0;width:48px;animation:hcruise 9s linear infinite}
+.hcar .wh{transform-box:fill-box;transform-origin:center;animation:spin .4s linear infinite}
+.hcar .bn{animation:rumble .3s ease-in-out infinite alternate}
+@keyframes hcruise{from{transform:translateX(-60px)}to{transform:translateX(100vw)}}
+.fusca .puff,.hcar .puff{transform-box:fill-box;transform-origin:center;opacity:0;animation:fpuff 1s ease-out infinite}
+.fusca .p2,.hcar .p2{animation-delay:.5s}
+.fusca .spd,.hcar .spd{animation:fspd .4s linear infinite}
+.fusca .beam,.hcar .beam{opacity:.35;animation:fbeam .5s ease-in-out infinite alternate}
+.fusca .bn,.hcar .bn{animation:fbump .28s ease-in-out infinite alternate}
+@keyframes fbump{to{transform:translateY(-2.5px) rotate(-1.4deg)}}
+@keyframes fbeam{to{opacity:.7}}
+@media (prefers-reduced-motion:reduce){
+.lf .car{animation:fbounce .5s ease-in-out infinite alternate!important}
+.lf .wh{animation:fspin .7s linear infinite!important}
+.lf .puff{animation:fpuff 1.4s ease-out infinite!important}
+.lf .puff.p2{animation-delay:.7s!important}
+.lf .spd{animation:fspd .6s linear infinite!important}
+.fusca{animation:cruise 13s linear infinite!important}
+.hcar{animation:hcruise 9s linear infinite!important}
+.fusca .wh,.hcar .wh{animation:spin .4s linear infinite!important}
+.fusca .bn,.hcar .bn{animation:fbump .28s ease-in-out infinite alternate!important}
+.fusca .puff,.hcar .puff{animation:fpuff 1s ease-out infinite!important}
+.fusca .p2,.hcar .p2{animation-delay:.5s!important}
+.fusca .spd,.hcar .spd{animation:fspd .4s linear infinite!important}
+.fusca .beam,.hcar .beam{animation:fbeam .5s ease-in-out infinite alternate!important}
+}
+.fusca .wh{transform-box:fill-box;transform-origin:center;animation:spin .4s linear infinite}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#inicio"><svg class="lf" viewBox="0 0 92 46" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <g class="spd"><rect x="0" y="16" width="9" height="2" rx="1" fill="#f5ece0"/><rect x="3" y="23" width="7" height="2" rx="1" fill="#f5ece0"/></g>
+    <g class="car">
+      <circle class="puff" cx="12" cy="33" r="3" fill="#bbb"/><circle class="puff p2" cx="12" cy="33" r="3" fill="#bbb"/>
+      <path d="M14 34 C12 28 15 25 20 24 C24 13 34 8 46 8 C58 8 67 14 70 24 C78 25 84 28 84 33 L84 36 L14 36 Z" fill="#e0211d"/>
+      <path d="M26 24 C29 16 36 12 44 12 L44 24 Z" fill="#cfeaf5"/>
+      <path d="M48 12 C56 12 62 16 65 24 L48 24 Z" fill="#cfeaf5"/>
+      <path d="M26 24 C29 16 36 12 44 12" fill="none" stroke="#9c1512" stroke-width="1.2"/>
+      <rect x="44" y="12" width="4" height="12" fill="#e0211d"/>
+      <path d="M17 36 L83 36 L83 38 L17 38 Z" fill="#16110f"/>
+      <ellipse cx="82" cy="30" rx="3" ry="3.2" fill="#ffe27a"/>
+      <rect x="15" y="30" width="3" height="3" rx="1" fill="#ff8a7a"/>
+      <path d="M52 28 h8" stroke="#9c1512" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M18 36 a10 10 0 0 1 20 0 z" fill="#16110f"/><g class="wh"><circle cx="28" cy="36.5" r="7" fill="#16110f"/><circle cx="28" cy="36.5" r="3.8" fill="#d9d9d9"/><path d="M28 32.7v7.6M24.2 36.5h7.6" stroke="#16110f" stroke-width="1.2"/></g>
+      <path d="M60 36 a10 10 0 0 1 20 0 z" fill="#16110f"/><g class="wh"><circle cx="70" cy="36.5" r="7" fill="#16110f"/><circle cx="70" cy="36.5" r="3.8" fill="#d9d9d9"/><path d="M70 32.7v7.6M66.2 36.5h7.6" stroke="#16110f" stroke-width="1.2"/></g>
+    </g>
+  </svg><div>CHEVOLKS <span>AUTO CENTER</span></div></a>
+  <nav><a href="#servicos">Serviços</a><a href="#referencia">Referência</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></nav>
+</div><div class="hroad"><svg class="hcar" viewBox="0 0 92 46" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <g class="spd"><rect x="-6" y="16" width="9" height="2" rx="1" fill="#f5ece0"/><rect x="-3" y="23" width="7" height="2" rx="1" fill="#f5ece0"/><rect x="-8" y="30" width="8" height="2" rx="1" fill="#f5ece0"/></g>
+    <g class="bn"><circle class="puff" cx="12" cy="33" r="3" fill="#bbb"/><circle class="puff p2" cx="12" cy="33" r="3" fill="#bbb"/><path class="beam" d="M85 29 L100 24 L100 38 L85 33 Z" fill="#ffe27a"/>
+      
+      <path d="M14 34 C12 28 15 25 20 24 C24 13 34 8 46 8 C58 8 67 14 70 24 C78 25 84 28 84 33 L84 36 L14 36 Z" fill="#e0211d"/>
+      <path d="M26 24 C29 16 36 12 44 12 L44 24 Z" fill="#cfeaf5"/>
+      <path d="M48 12 C56 12 62 16 65 24 L48 24 Z" fill="#cfeaf5"/>
+      <path d="M26 24 C29 16 36 12 44 12" fill="none" stroke="#9c1512" stroke-width="1.2"/>
+      <rect x="44" y="12" width="4" height="12" fill="#e0211d"/>
+      <path d="M17 36 L83 36 L83 38 L17 38 Z" fill="#16110f"/>
+      <ellipse cx="82" cy="30" rx="3" ry="3.2" fill="#ffe27a"/>
+      <rect x="15" y="30" width="3" height="3" rx="1" fill="#ff8a7a"/>
+      <path d="M52 28 h8" stroke="#9c1512" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M18 36 a10 10 0 0 1 20 0 z" fill="#16110f"/><g class="wh"><circle cx="28" cy="36.5" r="7" fill="#16110f"/><circle cx="28" cy="36.5" r="3.8" fill="#d9d9d9"/><path d="M28 32.7v7.6M24.2 36.5h7.6" stroke="#16110f" stroke-width="1.2"/></g>
+      <path d="M60 36 a10 10 0 0 1 20 0 z" fill="#16110f"/><g class="wh"><circle cx="70" cy="36.5" r="7" fill="#16110f"/><circle cx="70" cy="36.5" r="3.8" fill="#d9d9d9"/><path d="M70 32.7v7.6M66.2 36.5h7.6" stroke="#16110f" stroke-width="1.2"/></g>
+    </g>
+  </svg></div></header>
+
+<div class="hero" id="inicio">
+  <div class="gear g1">⚙️</div><div class="gear g2">⚙️</div>
+  <div class="wrap">
+    <div>
+      <span class="tag">Oficina mecânica · Mandaguari-PR</span>
+      <h1>Chevolks <em>Auto Center</em></h1>
+      <p>Aqui o seu carro está em boas mãos. Retífica, autopeças, elétrica, ar-condicionado, injeção eletrônica, alinhamento e balanceamento em um só lugar.</p>
+      <div class="cta"><a class="btn" href="https://wa.me/5544991188872">Chamar no WhatsApp</a><a class="btn o" href="#servicos">Ver serviços</a></div>
+    </div>
+    
+  </div>
+  <div class="road"></div>
+  <svg class="fusca" viewBox="0 0 92 46" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <g class="spd"><rect x="-6" y="16" width="9" height="2" rx="1" fill="#f5ece0"/><rect x="-3" y="23" width="7" height="2" rx="1" fill="#f5ece0"/><rect x="-8" y="30" width="8" height="2" rx="1" fill="#f5ece0"/></g>
+    <g class="bn"><circle class="puff" cx="12" cy="33" r="3" fill="#bbb"/><circle class="puff p2" cx="12" cy="33" r="3" fill="#bbb"/><path class="beam" d="M85 29 L100 24 L100 38 L85 33 Z" fill="#ffe27a"/>
+      
+      <path d="M14 34 C12 28 15 25 20 24 C24 13 34 8 46 8 C58 8 67 14 70 24 C78 25 84 28 84 33 L84 36 L14 36 Z" fill="#e0211d"/>
+      <path d="M26 24 C29 16 36 12 44 12 L44 24 Z" fill="#cfeaf5"/>
+      <path d="M48 12 C56 12 62 16 65 24 L48 24 Z" fill="#cfeaf5"/>
+      <path d="M26 24 C29 16 36 12 44 12" fill="none" stroke="#9c1512" stroke-width="1.2"/>
+      <rect x="44" y="12" width="4" height="12" fill="#e0211d"/>
+      <path d="M17 36 L83 36 L83 38 L17 38 Z" fill="#16110f"/>
+      <ellipse cx="82" cy="30" rx="3" ry="3.2" fill="#ffe27a"/>
+      <rect x="15" y="30" width="3" height="3" rx="1" fill="#ff8a7a"/>
+      <path d="M52 28 h8" stroke="#9c1512" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M18 36 a10 10 0 0 1 20 0 z" fill="#16110f"/><g class="wh"><circle cx="28" cy="36.5" r="7" fill="#16110f"/><circle cx="28" cy="36.5" r="3.8" fill="#d9d9d9"/><path d="M28 32.7v7.6M24.2 36.5h7.6" stroke="#16110f" stroke-width="1.2"/></g>
+      <path d="M60 36 a10 10 0 0 1 20 0 z" fill="#16110f"/><g class="wh"><circle cx="70" cy="36.5" r="7" fill="#16110f"/><circle cx="70" cy="36.5" r="3.8" fill="#d9d9d9"/><path d="M70 32.7v7.6M66.2 36.5h7.6" stroke="#16110f" stroke-width="1.2"/></g>
+    </g>
+  </svg>
+</div>
+
+<div class="strip"><div>RETÍFICA ★ AUTOPEÇAS ★ ELÉTRICA ★ AR-CONDICIONADO ★ INJEÇÃO ELETRÔNICA ★ ALINHAMENTO ★ BALANCEAMENTO ★ RETÍFICA ★ AUTOPEÇAS ★ ELÉTRICA ★ AR-CONDICIONADO ★ INJEÇÃO ELETRÔNICA ★ ALINHAMENTO ★ BALANCEAMENTO ★ </div></div>
+
+<section id="servicos"><div class="wrap">
+  <div class="title rv"><h2>Nossos serviços</h2><p>Tudo o que seu carro precisa em um só lugar</p></div>
+  <div class="grid">
+    <div class="card rv"><div class="ic">⚙️</div><h3>Retífica de motores</h3><p>Retificação de motores e peças com precisão e acabamento de qualidade.</p></div>
+    <div class="card rv"><div class="ic">🛞</div><h3>Alinhamento e balanceamento</h3><p>Mais estabilidade, conforto e economia de pneus.</p></div>
+    <div class="card rv"><div class="ic">🔧</div><h3>Autopeças</h3><p>Peças para o seu carro, com indicação de quem entende do assunto.</p></div>
+    <div class="card rv"><div class="ic">💻</div><h3>Injeção eletrônica</h3><p>Diagnóstico por scanner, limpeza de bicos e regulagem.</p></div>
+    <div class="card rv"><div class="ic">🔋</div><h3>Elétrica</h3><p>Bateria, alternador, motor de partida e iluminação.</p></div>
+    <div class="card rv"><div class="ic">❄️</div><h3>Ar-condicionado</h3><p>Higienização, recarga de gás e reparo do sistema de ar-condicionado.</p></div>
+  </div>
+</div></section>
+
+<section id="referencia" class="alt"><div class="wrap">
+  <div class="title rv"><h2>Referência de manutenção</h2><p>Guia rápido de intervalos típicos</p></div>
+  <div class="tbl rv"><table>
+    <thead><tr><th>Item</th><th>Intervalo típico</th><th>Sinal de alerta</th></tr></thead>
+    <tbody>
+      <tr><td>Óleo do motor</td><td>5.000 a 10.000 km</td><td>Luz de óleo, motor mais barulhento</td></tr>
+      <tr><td>Filtro de ar</td><td>10.000 a 15.000 km</td><td>Perda de força, consumo alto</td></tr>
+      <tr><td>Pastilhas de freio</td><td>20.000 a 40.000 km</td><td>Chiado ao frear</td></tr>
+      <tr><td>Fluido de freio</td><td>A cada 2 anos</td><td>Pedal "mole"</td></tr>
+      <tr><td>Correia dentada</td><td>50.000 a 60.000 km</td><td>Ruído na frente do motor</td></tr>
+      <tr><td>Velas</td><td>30.000 a 40.000 km</td><td>Falhas, dificuldade na partida</td></tr>
+      <tr><td>Alinhamento e balanceamento</td><td>10.000 km</td><td>Volante vibrando ou puxando</td></tr>
+      <tr><td>Bateria</td><td>2 a 4 anos</td><td>Partida fraca</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Valores aproximados. Siga sempre o manual do seu veículo.</p>
+</div></section>
+
+<section id="diferenciais"><div class="wrap">
+  <div class="title rv"><h2>Por que a Chevolks?</h2></div>
+  <div class="why">
+    <div class="rv"><i>🤝</i><b>CONFIANÇA</b>Orçamento transparente, sem surpresa</div>
+    <div class="rv"><i>❤️</i><b>PAIXÃO</b>Por clássicos como o fusca e por carros modernos</div>
+    <div class="rv"><i>🏅</i><b>QUALIDADE</b>Peças e serviços que você pode confiar</div>
+    <div class="rv"><i>✨</i><b>CAPRICHO</b>Cada carro tratado como se fosse nosso</div>
+    <div class="rv"><i>🧰</i><b>TUDO EM UM LUGAR</b>Retífica, peças, elétrica, ar, injeção e alinhamento</div>
+    <div class="rv"><i>💻</i><b>TECNOLOGIA</b>Diagnóstico por scanner na injeção eletrônica</div>
+    <div class="rv"><i>📍</i><b>NO CENTRO</b>Fácil de chegar, na Av. Amazonas em Mandaguari</div>
+    <div class="rv"><i>🕗</i><b>SEG A SÁB</b>Atendimento de segunda a sexta e também aos sábados</div>
+  </div>
+</div></section>
+
+<section id="atendimento" class="alt"><div class="wrap">
+  <div class="title rv"><h2>Como é o atendimento</h2><p>Simples, claro e sem enrolação</p></div>
+  <div class="steps">
+    <div class="rv">Traga seu carro<small>Ou chame no WhatsApp</small></div>
+    <div class="rv">Diagnóstico<small>Avaliamos o problema</small></div>
+    <div class="rv">Orçamento<small>Você aprova antes</small></div>
+    <div class="rv">Serviço<small>Feito com capricho</small></div>
+    <div class="rv">Entrega<small>Carro pronto e revisado</small></div>
+  </div>
+</div></section>
+
+<section id="contato" class="contact"><div class="wrap">
+  <div class="title rv"><h2>Fale com a gente</h2><p>Traga seu carro e peça seu orçamento</p></div>
+  <div class="cgrid">
+    <div class="rv"><h3>📍 Endereço</h3><p>Av. Amazonas, 1776<br>Centro, Mandaguari - PR<br>CEP 86975-000</p></div>
+    <div class="rv"><h3>📞 Telefones</h3><p><a href="https://wa.me/5544991188872">(44) 99118-8872</a> (celular)<br><a href="tel:+554432331911">(44) 3233-1911</a><br><a href="tel:+554432333825">(44) 3233-3825</a></p></div>
+    <div class="rv"><h3>🕗 Horário</h3><p>Seg a Sex: 8h às 18h<br>Sáb: 8h às 12h<br>Domingo: fechado</p></div>
+  </div>
+</div></section>
+
+<footer>Aqui o seu carro está em boas mãos · © 2026 Chevolks Auto Center · Mandaguari - PR</footer>
+<a class="wa" href="https://wa.me/5544991188872" aria-label="Chamar no WhatsApp">💬 WhatsApp</a>
+<script>
+(function(){var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var d=Array.prototype.indexOf.call(e.target.parentNode.children,e.target)*80;e.target.style.transitionDelay=d+'ms';e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
+els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
